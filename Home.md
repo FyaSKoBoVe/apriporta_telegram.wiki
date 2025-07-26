@@ -1,5 +1,7 @@
 # Benvenuto nel **"apriporta_telegram"** wiki!
 
+## Creare un Bot Telegram
+
 Passo 1: Aggiungere BotFather
 Devi aggiungere BotFather a [Telegram](https://play.google.com/store/apps/details?id=org.telegram.messenger&hl=en). Vai alla barra di ricerca di Telegram e digita "BotFather". È importante scrivere il nome esattamente per trovare il bot corretto. Con BotFather puoi programmare e gestire il tuo nuovo bot.
 
