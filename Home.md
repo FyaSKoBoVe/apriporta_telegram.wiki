@@ -2,10 +2,12 @@
 
 ## Creare un Bot Telegram
 
-Passo 1: Aggiungere BotFather
+**Passo 1: Aggiungere BotFather**
+
 Devi aggiungere BotFather a [Telegram](https://play.google.com/store/apps/details?id=org.telegram.messenger&hl=en). Vai alla barra di ricerca di Telegram e digita "BotFather". È importante scrivere il nome esattamente per trovare il bot corretto. Con BotFather puoi programmare e gestire il tuo nuovo bot.
 
-Passo 2: Creare un nuovo bot
+**Passo 2: Creare un nuovo bot**
+
 Una volta aperto BotFather, puoi iniziare digitando il messaggio /newbot. Questo ti darà la possibilità di scegliere un nome per il tuo bot. Il nome è destinato principalmente a te, non sarà visualizzato pubblicamente. Ad esempio, puoi chiamarlo "TestBot".
 
 Passo 3: Stabilire un username per il bot
@@ -13,7 +15,12 @@ Passo 3: Stabilire un username per il bot
 Dopo aver assegnato il nome, devi scegliere un username per il tuo bot. L'username deve sempre terminare con "_bot", ad esempio "NewsletterTest_bot". Questo è il nome con cui il tuo bot può essere trovato, quindi sceglilo con cura.
 
 Passo 4: Salvare l'indirizzo API
+
 BotFather ti genererà ora un indirizzo API. Questo è molto importante, poiché ne hai bisogno per controllare il tuo bot e consentirgli di inviare messaggi. Copia immediatamente questo indirizzo e salvalo in un posto sicuro.
+
+Si noti le ultime indicazioni che il BotFather ci dà. Per prima cosa specifica che il nostro Bot ha un indirizzo web composto dal dominio t.me e seguito dallo
+username che gli abbiamo attribuito. Inoltre, aspetto molto importante, viene raccomandato di custodire gelosamente il token ottenuto in quanto rappresenta lo
+strumento per poter gestire il funzionamento del Bot.
 
 
 
