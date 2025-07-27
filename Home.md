@@ -6,17 +6,36 @@
 
 Devi aggiungere BotFather a [Telegram](https://play.google.com/store/apps/details?id=org.telegram.messenger&hl=en). Vai alla barra di ricerca di Telegram e digita "BotFather". È importante scrivere il nome esattamente per trovare il bot corretto. Con BotFather puoi programmare e gestire il tuo nuovo bot.
 
+<img src="https://github.com/FyaSKoBoVe/apriporta/blob/c8f3c324c4badb8f8872f0d20b9cbef98e24ec1d/img/guidatelegram-03-img-01.jpg" width="auto" height="auto"/>
+
 **Passo 2: Creare un nuovo bot**
 
-Una volta aperto BotFather, puoi iniziare digitando il messaggio /newbot. Questo ti darà la possibilità di scegliere un nome per il tuo bot. Il nome è destinato principalmente a te, non sarà visualizzato pubblicamente. Ad esempio, puoi chiamarlo "TestBot".
+Una volta aperto BotFather, puoi iniziare digitando il messaggio /newbot. 
+
+<img src="https://github.com/FyaSKoBoVe/apriporta/blob/c8f3c324c4badb8f8872f0d20b9cbef98e24ec1d/img/guidatelegram-03-img-02.jpg" width="auto" height="auto"/>
+
+Questo ti darà la possibilità di scegliere un nome per il tuo bot. 
+
+<img src="https://github.com/FyaSKoBoVe/apriporta/blob/c8f3c324c4badb8f8872f0d20b9cbef98e24ec1d/img/guidatelegram-03-img-03.jpg" width="auto" height="auto"/>
+
+
+Il nome è destinato principalmente a te, non sarà visualizzato pubblicamente. Ad esempio, puoi chiamarlo "TestBot".
 
 Passo 3: Stabilire un username per il bot
 
-Dopo aver assegnato il nome, devi scegliere un username per il tuo bot. L'username deve sempre terminare con "_bot", ad esempio "NewsletterTest_bot". Questo è il nome con cui il tuo bot può essere trovato, quindi sceglilo con cura.
+Dopo aver assegnato il nome, devi scegliere un username per il tuo bot. L'username deve sempre terminare con "_bot", ad esempio "NewsletterTest_bot". 
+
+<img src="https://github.com/FyaSKoBoVe/apriporta/blob/881df2e4dbb6097b4e13740673484c459a35faac/img/guidatelegram-03-img-04-1.jpg" width="auto" height="auto"/>
+
+
+Questo è il nome con cui il tuo bot può essere trovato, quindi sceglilo con cura.
 
 Passo 4: Salvare l'indirizzo API
 
 BotFather ti genererà ora un indirizzo API. Questo è molto importante, poiché ne hai bisogno per controllare il tuo bot e consentirgli di inviare messaggi. Copia immediatamente questo indirizzo e salvalo in un posto sicuro.
+
+<img src="https://github.com/FyaSKoBoVe/apriporta/blob/881df2e4dbb6097b4e13740673484c459a35faac/img/guidatelegram-03-img-04.jpg" width="auto" height="auto"/>
+
 
 Si noti le ultime indicazioni che il BotFather ci dà. Per prima cosa specifica che il nostro Bot ha un indirizzo web composto dal dominio t.me e seguito dallo
 username che gli abbiamo attribuito. Inoltre, aspetto molto importante, viene raccomandato di custodire gelosamente il token ottenuto in quanto rappresenta lo
