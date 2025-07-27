@@ -43,14 +43,18 @@ strumento per poter gestire il funzionamento del Bot.
 
 ## Assemblaggio Circuito
 
-Il circuito si può effettuare su breadboard seguendo lo schema elettronico qui sotto:
+Il circuito si può assemblare su una breadboard seguendo lo schema elettronico qui sotto. In questo modo, prima di fare il circuito stampato, si ha la possibilità di testarlo.
 
 <img src="https://github.com/FyaSKoBoVe/apriporta/blob/3a743490508ad9bd0ced3ea0a67561c8f37dd8d4/img/schema01.png" width="1005" height="auto"/>
 
-mentre qui c'è un esempio di circuito stampato (PCB) creato con [EasyEDA](https://easyeda.com/)
+<br><br><br>
+
+Qui sotto c'è un esempio di circuito stampato (PCB) creato con [EasyEDA](https://easyeda.com/)
 (Questo è un esempio. Puoi farne uno da solo in modo che rispecchi le tue esigenze.)
 
 <img src="https://github.com/FyaSKoBoVe/apriporta/blob/3a743490508ad9bd0ced3ea0a67561c8f37dd8d4/img/schemapcb1.png" width="1005" height="auto"/>
+
+<br><br><br>
 
 e qui un esempio di come potrebbe venire.
 
