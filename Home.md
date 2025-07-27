@@ -34,7 +34,7 @@ Passo 4: Salvare l'indirizzo API
 
 BotFather ti genererà ora un indirizzo API. Questo è molto importante, poiché ne hai bisogno per controllare il tuo bot e consentirgli di inviare messaggi. Copia immediatamente questo indirizzo e salvalo in un posto sicuro.
 
-<img src="https://github.com/FyaSKoBoVe/apriporta/blob/881df2e4dbb6097b4e13740673484c459a35faac/img/guidatelegram-03-img-04.jpg" width="auto" height="auto"/>
+<img src="https://github.com/FyaSKoBoVe/apriporta/blob/218ab8eedd1c3998f471300fc6217ec2eff0177f/img/guidatelegram-03-img-04.jpg" width="auto" height="auto"/>
 
 
 Si noti le ultime indicazioni che il BotFather ci dà. Per prima cosa specifica che il nostro Bot ha un indirizzo web composto dal dominio t.me e seguito dallo
