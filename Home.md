@@ -1,6 +1,14 @@
 # Benvenuto nel **"apriporta_telegram"** wiki!
 
-Qui troverai una piegazione dettagliata di come creare un Bot Telegarm, 
+In questa guida troverai una spiegazione dettagliata su come far funzionare un apriporta utilizzando un ESP8266 e Telegram.
+
+Così potrai controllare l'apriporta da qualsiasi luogo ti trovi.
+
+Il progetto è nato per permettermi di aprire il portone del mio palazzo quando non sono in casa, ad esempio quando il corriere mi chiama per la consegna dicendo che in casa non c'è nessuno. In questo modo ho risolto questo problema.
+
+Di seguito ci sono i passaggi da seguire per creare il progetto.
+
+<br><br>
 
 ## Creare un Bot Telegram
 
@@ -38,34 +46,17 @@ BotFather ti genererà ora un indirizzo API. Questo è molto importante, poiché
 
 <img src="https://github.com/FyaSKoBoVe/apriporta/blob/218ab8eedd1c3998f471300fc6217ec2eff0177f/img/guidatelegram-03-img-04.jpg" width="auto" height="auto"/>
 
+<br>
 
 Si noti le ultime indicazioni che il BotFather ci dà. Per prima cosa specifica che il nostro Bot ha un indirizzo web composto dal dominio t.me e seguito dallo username che gli abbiamo attribuito. Inoltre, aspetto molto importante, viene raccomandato di custodire gelosamente il token ottenuto in quanto rappresenta lo strumento per poter gestire il funzionamento del Bot.
 
 Ed ecco fatto il Bot Telegram.
 
-Per aggiungere un'immagine e una descrizione al tuo bot Telegram, segui questi semplici passaggi tramite BotFather:
+Per aggiungere un'immagine al tuo bot Telegram, segui questi semplici passaggi:
 
-1. Aggiungi o modifica la descrizione
+Devi prima aprire @BotFather. Una volta avviata la chat con BotFather, usa il comando /mybots per visualizzare la lista dei tuoi bot. Seleziona il bot desiderato e poi scegli l'opzione "Edit Bot". Da lì, potrai scegliere "Edit Botpic" per caricare una nuova foto profilo. 
 
-    1. Apri Telegram e cerca @BotFather.
-
-    2. Digita il comando /setdescription.
-
-    3. Seleziona il bot a cui vuoi aggiungere la descrizione.
-
-    4. Inserisci il testo della descrizione (massimo 512 caratteri). Questa descrizione sarà visibile agli utenti prima che inizino a interagire con il tuo bot.
-
-2. Aggiungi o cambia l’immagine del profilo
-
-    1. Sempre su BotFather, invia il comando /setuserpic.
-
-    2. Scegli il bot da aggiornare.
-
-    3. Carica la foto che vuoi utilizzare. Puoi usare immagini fino a 640x360 px o GIF nei formati 320x180, 640x360, o 960x540 px per la cover della descrizione. Per il logo (foto profilo), puoi caricare un’immagine qualsiasi.
-
-    4. Dopo aver inviato la foto, riceverai conferma che l’immagine è stata aggiornata.
-
-
+<br><br>
 
 ## Assemblaggio Circuito
 
