@@ -41,10 +41,17 @@ Si noti le ultime indicazioni che il BotFather ci dà. Per prima cosa specifica 
 username che gli abbiamo attribuito. Inoltre, aspetto molto importante, viene raccomandato di custodire gelosamente il token ottenuto in quanto rappresenta lo
 strumento per poter gestire il funzionamento del Bot.
 
+## Assemblaggio Circuito
 
+Il circuito si può effettuare su breadboard seguendo lo schema elettronico qui sotto:
 
 <img src="https://github.com/FyaSKoBoVe/apriporta/blob/3a743490508ad9bd0ced3ea0a67561c8f37dd8d4/img/schema01.png" width="1005" height="auto"/>
 
+mentre qui c'è un esempio di circuito stampato (PCB) creato con [EasyEDA](https://easyeda.com/)
+(Questo è un esempio. Puoi farne uno da solo in modo che rispecchi le tue esigenze.)
+
 <img src="https://github.com/FyaSKoBoVe/apriporta/blob/3a743490508ad9bd0ced3ea0a67561c8f37dd8d4/img/schemapcb1.png" width="1005" height="auto"/>
+
+e qui un esempio di come potrebbe venire.
 
 <img src="https://github.com/FyaSKoBoVe/apriporta/blob/3a743490508ad9bd0ced3ea0a67561c8f37dd8d4/img/3D_PCB1_2025-07-25.png" width="1005" height="auto"/>
