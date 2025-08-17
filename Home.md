@@ -58,6 +58,12 @@ Devi prima aprire @BotFather. Una volta avviata la chat con BotFather, usa il co
 
 <br><br>
 
+## Trova chat ID
+    - Invia il Bot a chi lo potrà utilizzare
+    - Ogni utilizzatore dovrà mandarti il suo ID
+      - per trovarlo devono andare su  [@MyIDBot](https://telegram.me/myidbot) e nella chat mandare `/getid` per ottenere il proprio ID.
+      - Copia tutti gli ID
+
 ## Assemblaggio Circuito
 
 Il circuito si può assemblare su una breadboard seguendo lo schema elettronico qui sotto. In questo modo, prima di fare il circuito stampato, si ha la possibilità di testarlo.
