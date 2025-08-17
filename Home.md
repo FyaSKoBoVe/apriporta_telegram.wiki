@@ -56,13 +56,15 @@ Per aggiungere un'immagine al tuo bot Telegram, segui questi semplici passaggi:
 
 Devi prima aprire @BotFather. Una volta avviata la chat con BotFather, usa il comando /mybots per visualizzare la lista dei tuoi bot. Seleziona il bot desiderato e poi scegli l'opzione "Edit Bot". Da lì, potrai scegliere "Edit Botpic" per caricare una nuova foto profilo. 
 
-<br><br>
+<br>
 
 ## Trova chat ID
 1. Invia il Bot a chi lo potrà utilizzare
 2. Ogni utilizzatore dovrà mandarti il suo ID
    1. per trovarlo devono andare su  [@MyIDBot](https://telegram.me/myidbot) e nella chat mandare `/getid` per ottenere il proprio ID.
    2. Copia tutti gli ID
+
+<br>
 
 ## Assemblaggio Circuito
 
