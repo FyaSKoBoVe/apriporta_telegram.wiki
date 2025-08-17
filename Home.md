@@ -70,7 +70,7 @@ Devi prima aprire @BotFather. Una volta avviata la chat con BotFather, usa il co
 
 Il circuito si può assemblare su una breadboard seguendo lo schema elettronico qui sotto. In questo modo, prima di fare il circuito stampato, si ha la possibilità di testarlo.
 
-<img src="https://github.com/FyaSKoBoVe/apriporta/blob/3a743490508ad9bd0ced3ea0a67561c8f37dd8d4/img/schema01.png" width="1005" height="auto"/>
+<img src="https://github.com/FyaSKoBoVe/apriporta/blob/main/img/schema01_1.png" width="1005" height="auto"/>
 
 <br><br><br>
 
