@@ -59,11 +59,11 @@ Devi prima aprire @BotFather. Una volta avviata la chat con BotFather, usa il co
 <br><br>
 
 ## Trova chat ID
-    - Invia il Bot a chi lo potrà utilizzare
-    - Ogni utilizzatore dovrà mandarti il suo ID
-      - per trovarlo devono andare su  [@MyIDBot](https://telegram.me/myidbot) e 
+    1. Invia il Bot a chi lo potrà utilizzare
+    2. Ogni utilizzatore dovrà mandarti il suo ID
+      1. per trovarlo devono andare su  [@MyIDBot](https://telegram.me/myidbot) e 
 nella chat mandare `/getid` per ottenere il proprio ID.
-      - Copia tutti gli ID
+      2. Copia tutti gli ID
 
 ## Assemblaggio Circuito
 
